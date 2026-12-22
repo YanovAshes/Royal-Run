@@ -131,6 +131,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6780671821518251761}
+  - component: {fileID: 8878938408489183827}
   - component: {fileID: 7119698682523515074}
   - component: {fileID: 5755665364995678980}
   m_Layer: 0
@@ -156,6 +157,22 @@ Transform:
   - {fileID: 2057372503522988018}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8878938408489183827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8719238349587795671}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e789d3415581f53459c6bd62e3caf76f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObstacleHitEffect
+  hitType: 0
+  hitTrigger: Hit
+  stunTime: 0.5
+  slowPercent: 0
 --- !u!65 &7119698682523515074
 BoxCollider:
   m_ObjectHideFlags: 0

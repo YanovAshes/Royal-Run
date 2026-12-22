@@ -13,12 +13,16 @@ PrefabInstance:
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 5755665364995678980, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
+      propertyPath: m_Constraints
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5755665364995678980, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
       propertyPath: m_LinearDamping
-      value: 0.4
+      value: 0.05
       objectReference: {fileID: 0}
     - target: {fileID: 5755665364995678980, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
       propertyPath: m_AngularDamping
-      value: 0.6
+      value: 0.05
       objectReference: {fileID: 0}
     - target: {fileID: 6780671821518251761, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -62,15 +66,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7119698682523515074, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
       propertyPath: m_Size.x
-      value: 2
+      value: 1.8
       objectReference: {fileID: 0}
     - target: {fileID: 7119698682523515074, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
       propertyPath: m_Size.y
-      value: 2.43658
+      value: 2.2
       objectReference: {fileID: 0}
     - target: {fileID: 7119698682523515074, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
       propertyPath: m_Size.z
       value: 1.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7119698682523515074, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7119698682523515074, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
       propertyPath: m_Center.x
@@ -157,8 +165,8 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 1.3
-  m_Height: 3
+  m_Radius: 1.4
+  m_Height: 3.2
   m_Direction: 1
   m_Center: {x: 0, y: 1.2, z: 0.1}
 --- !u!1001 &7593102558460108842

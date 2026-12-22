@@ -46,6 +46,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7649526341908231969}
   - component: {fileID: -5861887986660401855}
+  - component: {fileID: -8776984199430877586}
   m_Layer: 0
   m_Name: Chunk Prefab
   m_TagString: Untagged
@@ -69,6 +70,33 @@ Transform:
   - {fileID: 4473657108723703916}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!54 &-8776984199430877586
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6821770828309511666}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!114 &-5861887986660401855
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -82,10 +110,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Chunk
   fencePrefab: {fileID: 3957633969900289059, guid: cc3ae49a975ab214e900f60560233955, type: 3}
+  applePrefab: {fileID: 0}
+  iconPrefab: {fileID: 0}
   lanes:
-  - -2.5
+  - -3
   - 0
-  - 2.5
+  - 3
+  chunkLength: 10
+  minFence: 0
+  maxFence: 2
+  itemConfigs:
+  - type: 0
+    prefab: {fileID: 8538993422293470167, guid: a97e4f00554db454a9222f0dfefaa562, type: 3}
+    weight: 30
+    minCount: 1
+    maxCount: 1
+    spacing: 0
+  - type: 1
+    prefab: {fileID: 3909606952553898480, guid: 024cec4040dd907438faf540f135f8b7, type: 3}
+    weight: 50
+    minCount: 1
+    maxCount: 5
+    spacing: 1.5
 --- !u!1 &9037922107599406500
 GameObject:
   m_ObjectHideFlags: 0
@@ -184,7 +230,7 @@ BoxCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9037922107599406500}
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 13400000, guid: 1840559fb7777674aa975192fa9cc6de, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0

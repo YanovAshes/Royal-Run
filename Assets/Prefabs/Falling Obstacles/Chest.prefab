@@ -13,12 +13,16 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5755665364995678980, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
+      propertyPath: m_Constraints
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5755665364995678980, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
       propertyPath: m_LinearDamping
-      value: 0.15
+      value: 0.05
       objectReference: {fileID: 0}
     - target: {fileID: 5755665364995678980, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
       propertyPath: m_AngularDamping
-      value: 0.6
+      value: 0.05
       objectReference: {fileID: 0}
     - target: {fileID: 6780671821518251761, guid: c73cc884f68b8ae458de003bc405eea1, type: 3}
       propertyPath: m_LocalPosition.x
