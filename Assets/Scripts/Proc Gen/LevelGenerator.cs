@@ -2,18 +2,21 @@ using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 
-public class LevelGenerator : MonoBehaviour
+public class LevelGenerator : Singleton<LevelGenerator>
 {
+    [Header("引用")]
     [SerializeField] CameraController cameraController;
     [SerializeField] GameObject chunkPrefab;
     [SerializeField] Transform chunkParent;
+    [Header("关卡设置")]
     [SerializeField] int startingChunksAmount = 12;
+    [Tooltip("尽量不要改变，除非要改动整个平台")]
     [SerializeField] float chunkLength = 10.0f;
     [SerializeField] float moveSpeed = 18.0f;
     [SerializeField] float minSpeed = 2.0f;
-    [SerializeField] float maxSpeed = 30.0f;
-    [SerializeField] float minGravityZ = -5.0f;
-    [SerializeField] float maxGravityZ = -15.0f;
+    [SerializeField] float maxSpeed = 20.0f;
+    [SerializeField] float minGravityZ = -10.0f;
+    [SerializeField] float maxGravityZ = -2.0f;
 
 
     // [SerializeField] GameObject[] chunks;
@@ -22,8 +25,9 @@ public class LevelGenerator : MonoBehaviour
 
     private Camera mainCamera;
 
-    private void Awake()
+    protected override void Awake()
     {
+        base.Awake();
         mainCamera = Camera.main;
     }
 
@@ -97,7 +101,8 @@ public class LevelGenerator : MonoBehaviour
 
     public void ChangeChunkMoveSpeed(float speed)
     {
-        moveSpeed = Mathf.Clamp(moveSpeed + speed, minSpeed, maxSpeed);
+        float newMoveSpeed = moveSpeed + speed;
+        moveSpeed = Mathf.Clamp(newMoveSpeed, minSpeed, maxSpeed);
 
         Physics.gravity = new Vector3(Physics.gravity.x, Physics.gravity.y, Mathf.Clamp(Physics.gravity.z - speed, minGravityZ, maxGravityZ));
         cameraController.ChangeCameraFov(speed);

@@ -6,7 +6,6 @@ public class PlayerCollisionHandler : MonoBehaviour
 
     [SerializeField] private Animator animator;
     [SerializeField] float collisionCooldown = 1.0f;
-    [SerializeField] LevelGenerator levelGenerator;
     [SerializeField] float adjustChangeMoveSpeedAmount = -2.0f;
     [SerializeField] CinemachineImpulseSource cinemachineImpulse;
     [SerializeField] float cameraImpulseFore = 0.5f;
@@ -28,8 +27,8 @@ public class PlayerCollisionHandler : MonoBehaviour
         }
             
 
-        if (levelGenerator != null)
-            levelGenerator.ChangeChunkMoveSpeed(adjustChangeMoveSpeedAmount);
+        if (LevelGenerator.Instance != null)
+            LevelGenerator.Instance.ChangeChunkMoveSpeed(adjustChangeMoveSpeedAmount);
     }
 
     private void OnCollisionEnter(Collision collision)

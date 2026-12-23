@@ -2,8 +2,9 @@ using UnityEngine;
 
 public class Coin : PickUp
 {
+    [SerializeField] int scoreAmount = 10;
     protected override void OnPickUp()
     {
-        Debug.Log("Coin!");
+        ScoreManager.Instance.Add(scoreAmount);
     }
 }
