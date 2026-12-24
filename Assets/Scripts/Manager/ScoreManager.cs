@@ -21,11 +21,19 @@ public class ScoreManager : Singleton<ScoreManager>
 
     public void Add(int score)
     {
+        if (GameManager.Instance.GetGameOver)
+        {
+            return;
+        }
         nScore += score;
         SetScoreTxt();
     }
     public void Sub(int score)
     {
+        if (GameManager.Instance.GetGameOver)
+        {
+            return;
+        }
         nScore -= score;
         SetScoreTxt();
     }
